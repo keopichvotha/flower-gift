@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Bouquet Just for You</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ambient-bg" aria-hidden="true"></div>
+  <canvas id="fx-canvas" class="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Opening Screen -->
+  <section id="opening-screen" class="opening-screen" aria-label="Gift opening screen">
+    <div class="opening-card">
+      <p class="opening-kicker">A Digital Pixel Gift</p>
+      <h1 id="opening-headline" class="opening-headline">A Bouquet Just for You</h1>
+      <p class="opening-subtitle">
+        Tap below to unwrap your pixel-art flower bouquet.
+      </p>
+      <button id="open-gift-btn" class="open-gift-btn" type="button">
+        Open Your Gift 🎁
+      </button>
+    </div>
+  </section>
+
+  <!-- Main Gift Reveal Experience -->
+  <main id="gift-stage" class="gift-stage" aria-live="polite">
+    <div class="bouquet-frame">
+      <div class="bouquet-halo" aria-hidden="true"></div>
+      <img
+        id="bouquet-image"
+        class="bouquet-image"
+        src="assets/bouquet-reference.png"
+        data-fallback="assets/1000025208.jpg"
+        alt="Pixel-art bouquet of purple and lavender flowers, pink roses, yellow blooms, white daisies with dark centers, green stems, cream wrapping paper, and a pink ribbon"
+      />
+    </div>
+
+    <article id="message-card" class="message-card" aria-label="Personal gift message">
+      <h2 id="gift-headline" class="message-headline">A Bouquet Just for You</h2>
+      <p id="gift-message" class="message-body">
+        May your days always be filled with happiness, love, and beautiful moments.
+      </p>
+      <p class="message-from">With love, <span id="gift-sender">VTHA</span></p>
+    </article>
+
+    <button id="replay-btn" class="replay-btn" type="button" aria-label="Replay gift opening animation">
+      Replay Gift ✨
+    </button>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
